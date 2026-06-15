@@ -1,0 +1,124 @@
+{
+  "nodes": [
+    { "id": "root",          "name": "Nexus University",      "group": 0, "val": 40, "type": "University Hub", "description": "The central research and innovation hub of Nexus University — home to 4 faculties, 15 research labs, and over 200 active projects, grants, and AI-driven initiatives. Founded in 1972, ranked top-50 globally in research output." },
+
+    { "id": "dept-cs",       "name": "Computer Science",      "group": 1, "val": 22, "type": "Department",     "description": "Faculty of Computer Science and Artificial Intelligence. Covers machine learning, distributed systems, human-computer interaction, and cybersecurity. ~120 graduate students, 18 faculty members." },
+    { "id": "dept-bio",      "name": "Biosciences",           "group": 2, "val": 22, "type": "Department",     "description": "Faculty of Biological and Life Sciences. Research spans genomics, neuroscience, synthetic biology, and environmental ecology. Home to the university's CRISPR Ethics Board." },
+    { "id": "dept-eng",      "name": "Engineering",           "group": 3, "val": 22, "type": "Department",     "description": "Faculty of Applied Engineering and Robotics. Focuses on mechatronics, aerospace structures, civil resilience, and clean energy systems. Industry partnerships with 40+ firms." },
+    { "id": "dept-soc",      "name": "Social Sciences",       "group": 4, "val": 22, "type": "Department",     "description": "Faculty of Social Sciences and Policy Research. Covers behavioral economics, urban planning, public health data science, and international relations." },
+
+    { "id": "lab-ai",        "name": "AI Systems Lab",        "group": 1, "val": 14, "type": "Research Lab",   "description": "Focused on large-scale machine learning infrastructure, LLM fine-tuning pipelines, and responsible AI deployment. PI: Dr. Amara Osei. Currently running 3 DARPA-funded projects." },
+    { "id": "lab-hci",       "name": "HCI Lab",               "group": 1, "val": 14, "type": "Research Lab",   "description": "Human-Computer Interaction research: spatial computing, gesture UI, and accessibility tech. PI: Dr. Ling Zhao. Notable project: TouchSense haptic feedback system." },
+    { "id": "lab-sec",       "name": "CyberSec Lab",          "group": 1, "val": 14, "type": "Research Lab",   "description": "Cybersecurity and cryptography research. Specializes in zero-trust architecture, post-quantum cryptography, and penetration testing frameworks. PI: Dr. Marcus Webb." },
+    { "id": "lab-nlp",       "name": "NLP Lab",               "group": 1, "val": 14, "type": "Research Lab",   "description": "Natural Language Processing lab studying multilingual models, discourse analysis, and low-resource language preservation. PI: Dr. Fatima Al-Rashid. 12 PhD candidates." },
+
+    { "id": "lab-neuro",     "name": "NeuroTech Lab",         "group": 2, "val": 14, "type": "Research Lab",   "description": "Brain-machine interface research and neural signal decoding. Collaborates with university hospital. PI: Dr. James Ikenna. IRB approval active for 4 human-subject studies." },
+    { "id": "lab-genomics",  "name": "Genomics Lab",          "group": 2, "val": 14, "type": "Research Lab",   "description": "Functional genomics and CRISPR therapeutic research. PI: Dr. Yuki Tanaka. Sequencing capacity: 2TB/day. Active NIH R01 grant ($2.1M, 2023-2027)." },
+    { "id": "lab-eco",       "name": "Ecology Lab",           "group": 2, "val": 14, "type": "Research Lab",   "description": "Field ecology and climate change impact research. Drone-based habitat monitoring, species distribution modeling. PI: Dr. Clara Santos. Field sites in 3 continents." },
+
+    { "id": "lab-robo",      "name": "Robotics Lab",          "group": 3, "val": 14, "type": "Research Lab",   "description": "Autonomous systems and swarm robotics. Current flagship project: ARES — an autonomous rescue drone system. PI: Dr. Tariq Nour. Annual budget: $850K." },
+    { "id": "lab-energy",    "name": "Clean Energy Lab",      "group": 3, "val": 14, "type": "Research Lab",   "description": "Solid-state battery research, solar cell efficiency optimization, and hydrogen fuel cell systems. PI: Dr. Ingrid Hofer. 2 pending patents filed 2024." },
+    { "id": "lab-civil",     "name": "Civil Resilience Lab",  "group": 3, "val": 14, "type": "Research Lab",   "description": "Earthquake-resistant structures, flood modeling, and smart materials for infrastructure. PI: Dr. Andres Vega. Key partner: City of Toronto urban resilience program." },
+
+    { "id": "lab-urban",     "name": "Urban Policy Lab",      "group": 4, "val": 14, "type": "Research Lab",   "description": "Data-driven urban planning, smart city governance, and housing policy analysis. PI: Dr. Priya Mehta. Tools: GIS, agent-based simulations, census ML pipelines." },
+    { "id": "lab-health",    "name": "Public Health Lab",     "group": 4, "val": 14, "type": "Research Lab",   "description": "Epidemiological modeling, vaccine equity research, and health data infrastructure. PI: Dr. Solomon Adeyemi. Contributed to 3 WHO policy briefs." },
+    { "id": "lab-behav",     "name": "Behavioral Econ Lab",   "group": 4, "val": 14, "type": "Research Lab",   "description": "Nudge theory, financial decision-making, and policy simulation. PI: Dr. Nina Kovacs. RCT studies underway in 2 provinces." },
+
+    { "id": "sop-data-cs",   "name": "Data Governance SOP",  "group": 1, "val": 7,  "type": "SOP",            "description": "Standard Operating Procedure for data collection, labeling, storage, and access control in CS labs. Mandates anonymization, version-controlled datasets, and quarterly audits. Ref: CS-SOP-001." },
+    { "id": "sop-safety-ai", "name": "AI Ethics Checklist",  "group": 1, "val": 7,  "type": "SOP",            "description": "Pre-deployment AI ethics review checklist. Covers bias audits, explainability requirements, consent protocols, and red-teaming documentation. Required for all externally deployed models. Ref: CS-SOP-002." },
+    { "id": "sop-access-lab","name": "Lab Access Protocol",  "group": 1, "val": 7,  "type": "SOP",            "description": "Physical and digital access control for all CS lab spaces. Includes key card provisioning, VPN onboarding, and visitor badge procedures. Ref: CS-SOP-003." },
+    { "id": "sop-incident",  "name": "Incident Response SOP","group": 1, "val": 7,  "type": "SOP",            "description": "Cybersecurity incident response playbook. Defines escalation paths, isolation procedures, forensic logging, and communication templates for breach events. Ref: CS-SOP-004." },
+
+    { "id": "sop-irb",       "name": "IRB Submission SOP",   "group": 2, "val": 7,  "type": "SOP",            "description": "Institutional Review Board submission process for human-subject research. Covers informed consent forms, risk classification, and amendment procedures. Ref: BIO-SOP-001." },
+    { "id": "sop-bio-safety","name": "Biosafety Level SOP",  "group": 2, "val": 7,  "type": "SOP",            "description": "BSL-1 and BSL-2 lab safety protocols: PPE requirements, waste disposal, decontamination procedures, and emergency spill response. Ref: BIO-SOP-002." },
+    { "id": "sop-sample",    "name": "Sample Chain-of-Custody","group": 2,"val": 7,  "type": "SOP",            "description": "Biological sample handling and tracking: labeling standards, storage temperatures, cross-lab transfer authorization, and disposal timelines. Ref: BIO-SOP-003." },
+
+    { "id": "sop-robo-test", "name": "Robotics Test SOP",    "group": 3, "val": 7,  "type": "SOP",            "description": "Safety and validation protocol for autonomous systems field testing. Requires pre-flight checklists, kill-switch verification, airspace clearance, and post-test debrief logs. Ref: ENG-SOP-001." },
+    { "id": "sop-equip",     "name": "Equipment Maintenance","group": 3, "val": 7,  "type": "SOP",            "description": "Scheduled maintenance, calibration logging, and out-of-service tagging for all engineering lab equipment valued over $5,000. Ref: ENG-SOP-002." },
+    { "id": "sop-patent",    "name": "IP & Patent Filing SOP","group": 3,"val": 7,  "type": "SOP",            "description": "Intellectual property disclosure process: invention disclosure forms, prior art searches, faculty-university IP split agreements, and external filing timelines. Ref: ENG-SOP-003." },
+
+    { "id": "sop-survey",    "name": "Survey Research SOP",  "group": 4, "val": 7,  "type": "SOP",            "description": "Design, administration, and data handling for human behavioral surveys. Includes informed consent, anonymization standards, and GDPR-compliant storage. Ref: SOC-SOP-001." },
+    { "id": "sop-policy",    "name": "Policy Brief Workflow", "group": 4, "val": 7,  "type": "SOP",            "description": "End-to-end process for producing and submitting government or NGO policy briefs. Covers peer review, co-author sign-off, embargo management, and media release. Ref: SOC-SOP-002." },
+    { "id": "sop-rct",       "name": "RCT Ethics SOP",       "group": 4, "val": 7,  "type": "SOP",            "description": "Randomized Controlled Trial ethics requirements: pre-registration on OSF/ClinicalTrials.gov, stopping rules, data monitoring committee, and public results disclosure. Ref: SOC-SOP-003." },
+
+    { "id": "agent-nexus",   "name": "Nexus AI Assistant",   "group": 0, "val": 10, "type": "AI Agent",       "description": "University-wide AI co-pilot built on Claude. Handles grant discovery, cross-lab collaboration matching, SOP Q&A, and research brief generation. Integrated with all departmental knowledge bases." },
+    { "id": "agent-lit",     "name": "LitScan Agent",        "group": 1, "val": 8,  "type": "AI Agent",       "description": "Automated literature review agent. Scans ArXiv, PubMed, and Semantic Scholar daily. Generates weekly digests per lab topic. Flags papers citing Nexus researchers." },
+    { "id": "agent-grant",   "name": "GrantRadar Agent",     "group": 0, "val": 8,  "type": "AI Agent",       "description": "Monitors federal and private grant databases (NSERC, NIH, NSF, Gates Foundation). Matches open calls to faculty profiles. Auto-drafts LOI outlines for review." },
+    { "id": "agent-robo",    "name": "ARES Control Agent",   "group": 3, "val": 8,  "type": "AI Agent",       "description": "On-board AI agent for the ARES autonomous rescue drone. Handles obstacle avoidance, mission planning, and real-time telemetry logging. Runs on edge hardware." },
+
+    { "id": "proj-llm",      "name": "FineTune Pipeline",    "group": 1, "val": 8,  "type": "Project",        "description": "Active project: domain-specific LLM fine-tuning infrastructure for academic corpora. Using QLoRA on A100 cluster. Target: sub-5B param models for faculty research assistants." },
+    { "id": "proj-crispr",   "name": "CRISPR Therapy Trial", "group": 2, "val": 8,  "type": "Project",        "description": "Phase 1 trial design for CRISPR-based gene correction in rare metabolic disorders. In collaboration with University Hospital. IRB approved Oct 2024. First patient cohort: Q2 2025." },
+    { "id": "proj-swarm",    "name": "Swarm Robotics",       "group": 3, "val": 8,  "type": "Project",        "description": "Multi-agent swarm coordination for disaster mapping. Fleet of 12 custom UAVs. Algorithm: distributed consensus plus stigmergic communication. Field trial scheduled Alberta 2025." },
+    { "id": "proj-nudge",    "name": "Nudge Policy Trial",   "group": 4, "val": 8,  "type": "Project",        "description": "Provincial RCT testing behavioral nudges for pension enrollment. 4,200 participants. Co-funded by Ministry of Finance. Results expected Q3 2025." },
+    { "id": "proj-battery",  "name": "SolidState Battery R&D","group": 3,"val": 8,  "type": "Project",        "description": "Next-gen solid electrolyte development for EV batteries. Target: 400 Wh/kg energy density. Industry co-funding from two automotive OEMs. Patent filing in progress." }
+  ],
+  "links": [
+    { "source": "root",         "target": "dept-cs" },
+    { "source": "root",         "target": "dept-bio" },
+    { "source": "root",         "target": "dept-eng" },
+    { "source": "root",         "target": "dept-soc" },
+    { "source": "root",         "target": "agent-nexus" },
+    { "source": "root",         "target": "agent-grant" },
+
+    { "source": "dept-cs",      "target": "lab-ai" },
+    { "source": "dept-cs",      "target": "lab-hci" },
+    { "source": "dept-cs",      "target": "lab-sec" },
+    { "source": "dept-cs",      "target": "lab-nlp" },
+
+    { "source": "dept-bio",     "target": "lab-neuro" },
+    { "source": "dept-bio",     "target": "lab-genomics" },
+    { "source": "dept-bio",     "target": "lab-eco" },
+
+    { "source": "dept-eng",     "target": "lab-robo" },
+    { "source": "dept-eng",     "target": "lab-energy" },
+    { "source": "dept-eng",     "target": "lab-civil" },
+
+    { "source": "dept-soc",     "target": "lab-urban" },
+    { "source": "dept-soc",     "target": "lab-health" },
+    { "source": "dept-soc",     "target": "lab-behav" },
+
+    { "source": "lab-ai",       "target": "sop-data-cs" },
+    { "source": "lab-ai",       "target": "sop-safety-ai" },
+    { "source": "lab-ai",       "target": "proj-llm" },
+    { "source": "lab-ai",       "target": "agent-lit" },
+
+    { "source": "lab-hci",      "target": "sop-access-lab" },
+    { "source": "lab-sec",      "target": "sop-incident" },
+    { "source": "lab-sec",      "target": "sop-access-lab" },
+    { "source": "lab-nlp",      "target": "sop-data-cs" },
+    { "source": "lab-nlp",      "target": "agent-lit" },
+
+    { "source": "lab-neuro",    "target": "sop-irb" },
+    { "source": "lab-genomics", "target": "sop-irb" },
+    { "source": "lab-genomics", "target": "sop-bio-safety" },
+    { "source": "lab-genomics", "target": "sop-sample" },
+    { "source": "lab-genomics", "target": "proj-crispr" },
+    { "source": "lab-eco",      "target": "sop-sample" },
+
+    { "source": "lab-robo",     "target": "sop-robo-test" },
+    { "source": "lab-robo",     "target": "sop-equip" },
+    { "source": "lab-robo",     "target": "proj-swarm" },
+    { "source": "lab-robo",     "target": "agent-robo" },
+
+    { "source": "lab-energy",   "target": "sop-patent" },
+    { "source": "lab-energy",   "target": "sop-equip" },
+    { "source": "lab-energy",   "target": "proj-battery" },
+
+    { "source": "lab-civil",    "target": "sop-equip" },
+
+    { "source": "lab-urban",    "target": "sop-policy" },
+    { "source": "lab-health",   "target": "sop-irb" },
+    { "source": "lab-health",   "target": "sop-policy" },
+    { "source": "lab-behav",    "target": "sop-survey" },
+    { "source": "lab-behav",    "target": "sop-rct" },
+    { "source": "lab-behav",    "target": "proj-nudge" },
+
+    { "source": "agent-nexus",  "target": "lab-ai" },
+    { "source": "agent-nexus",  "target": "lab-nlp" },
+    { "source": "agent-grant",  "target": "lab-genomics" },
+    { "source": "agent-grant",  "target": "lab-energy" },
+
+    { "source": "proj-swarm",   "target": "agent-robo" },
+    { "source": "proj-llm",     "target": "agent-lit" }
+  ]
+}
